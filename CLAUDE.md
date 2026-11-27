@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Stash is a self-hosted Go web app for organising a media collection. Single binary serves a GraphQL API + an embedded React UI; data lives in SQLite. Released under AGPL.
 
 - Backend: Go (entry: [cmd/stash/main.go](cmd/stash/main.go)), GraphQL via gqlgen, SQLite via `jmoiron/sqlx` + `golang-migrate`.
-- Frontend: React 17 + TypeScript + Vite + Apollo client, in [ui/v2.5/](ui/v2.5/). pnpm is the package manager; npm scripts are the entry points.
+- Frontend: React 18 + TypeScript + Vite + Apollo client, in [ui/v2.5/](ui/v2.5/). pnpm is the package manager; npm scripts are the entry points.
 - Companion binary: `phasher` (perceptual hashing), entry at [cmd/phasher/](cmd/phasher/).
 
 ## Build & development
